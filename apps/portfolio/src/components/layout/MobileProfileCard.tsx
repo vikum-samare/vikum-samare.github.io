@@ -48,7 +48,7 @@ export function MobileProfileCard({
             <span className="w-3 h-3 rounded-full bg-accent-primary" />
           </div>
           <p className="text-xl sm:text-2xl text-text-primary">{profile.title}</p>
-          <p className="text-lg text-text-secondary">{profile.subtitle}</p>
+          <p className="text-xl sm:text-2xl text-text-secondary">{profile.subtitle}</p>
         </div>
 
         <div className="text-center w-full">
