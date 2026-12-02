@@ -1,15 +1,16 @@
 # Vikum Samaranayake
 
-> Fullstack Engineer & Mobile Developer based in Singapore with 8+ years of experience building web applications, mobile platforms, and scalable backend systems.
+> Senior Full Stack & Product Engineer based in Mannheim, Germany, with 10 years of experience building web, mobile and backend products.
 
-Vikum Samaranayake is a product-focused software engineer specialising in fullstack web, mobile, and backend development. He has worked across fintech, food tech, and real estate marketplaces in Singapore and Sri Lanka, leading development teams and delivering impactful products at companies including PropertyGuru Group and Maybank.
+Vikum Samaranayake is a product-minded full stack engineer who owns products end to end: shaping the problem with product and design, building across frontend, backend and mobile, then measuring with live data. He has worked across fintech, proptech, food tech and hospitality SaaS, at companies including PropertyGuru Group and Maybank Singapore, and has full right to work in Germany.
 
 ## Experience
 
-- **Senior Software Engineer** at PropertyGuru Group, Singapore (2022 – Present): Building marketplace agent products with a focus on web and backend development.
-- **Software Engineer / Lead Developer** at Maybank, Singapore (2021 – 2022): Built features for Maybank web banking app and led mobile banking app development team.
-- **Senior Software Engineer** at Aeturnum Lanka (Pvt) Ltd (2021): Developed web-based features for Incentivio, a US-based food tech digital ordering platform.
-- **Software Engineer / Lead Engineer** at Noetic Marketing Technologies (Pvt) Ltd (2018 – 2021): Led mobile/web development teams and integrated microservices into frontend products.
+- **Full Stack Engineer → Senior Full Stack Engineer (Product)** at PropertyGuru Group (Sep 2022 – Present): Rebuilt the reporting and billing modules across web and mobile; diagnosed an 89% post-sign-up drop-off on the pay-per-listing platform and lifted created listings 7% in two weeks; major part in moving the legacy PHP Symfony codebase to TypeScript.
+- **Software Engineer → Lead Engineer** at Maybank Singapore (Sep 2021 – Sep 2022): Web internet banking v2 in React, then Lead Engineer on the new mobile banking app, leading two squads in parallel.
+- **Senior Software Engineer (Consultant)** at Aeturnum (Mar 2021 – Sep 2021): ACH admin portal with Dwolla and web ordering for Incentivio, a US food tech platform.
+- **Software Engineer → Team Lead** at Noetic Marketing Technologies (Dec 2018 – Mar 2021): Team lead for the Noetic1 hospitality SaaS admin platform.
+- **Associate Software Engineer → Software Engineer** at Innovative Software Engineering (Jun 2015 – Dec 2018).
 
 ## Education
 
@@ -25,7 +26,7 @@ Databases: MySQL, MongoDB, DynamoDB, BigQuery, Redis
 ## Services
 
 - Frontend & Product Development (React, Next.js, Tailwind CSS)
-- Backend & System Architecture (NestJS, MySQL, MongoDB, Redis, Python)
+- Backend & System Architecture (NestJS, MySQL, MongoDB, Redis)
 - Mobile & DevOps Engineering (React Native, Docker, GitHub Actions, AWS)
 
 ## Contact

@@ -1,6 +1,6 @@
 # vikum.dev — Portfolio
 
-Personal portfolio site for [Vikum Samaranayake](https://vikum.dev), a Fullstack Engineer & Mobile Developer based in Singapore.
+Personal portfolio site for [Vikum Samaranayake](https://vikum.dev), a Senior Full Stack & Product Engineer based in Mannheim, Germany.
 
 ---
 

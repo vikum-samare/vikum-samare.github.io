@@ -20,7 +20,7 @@ export default function HomePage() {
       <Head>
         <title>{content.meta.title}</title>
         <meta name="description" content={content.meta.description} />
-        <meta name="keywords" content="Vikum Samaranayake, Vikum, fullstack engineer, mobile developer, Singapore, React, Next.js, TypeScript, Node.js" />
+        <meta name="keywords" content="Vikum Samaranayake, Vikum, full stack engineer, product engineer, mobile developer, Mannheim, Germany, React, Next.js, TypeScript, Node.js" />
         <link rel="canonical" href="https://vikum.dev/" />
         <link rel="alternate" hrefLang="en" href="https://vikum.dev/" />
         <link rel="alternate" hrefLang="de" href="https://vikum.dev/de/" />
@@ -43,9 +43,9 @@ export default function HomePage() {
             name: 'Vikum Samaranayake',
             url: 'https://vikum.dev/',
             image: 'https://vikum.dev/profile.webp',
-            jobTitle: 'Fullstack Engineer & Mobile Developer',
-            worksFor: { '@type': 'Organization', name: 'Freelance' },
-            address: { '@type': 'PostalAddress', addressLocality: 'Singapore' },
+            jobTitle: 'Senior Full Stack & Product Engineer',
+            worksFor: { '@type': 'Organization', name: 'PropertyGuru Group' },
+            address: { '@type': 'PostalAddress', addressLocality: 'Mannheim', addressCountry: 'DE' },
             sameAs: [
               'https://github.com/vikum-samare',
               'https://www.linkedin.com/in/vikum-samaranayake',

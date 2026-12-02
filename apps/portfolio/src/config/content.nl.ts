@@ -4,15 +4,15 @@ import { SiteContent } from '@/types';
 export const nlContent: SiteContent = {
   locale: 'nl',
   meta: {
-    title: 'Vikum Samaranayake - Fullstack Engineer & Mobile Developer',
-    description: 'Vikum Samaranayake is een Fullstack Engineer en Mobile Developer gevestigd in Singapore met meer dan 8 jaar ervaring in het bouwen van webapps, mobiele platforms en schaalbare systemen.',
+    title: 'Vikum Samaranayake - Senior Full Stack & Product Engineer',
+    description: 'Vikum Samaranayake is senior full stack & product engineer in Mannheim, Duitsland, met 10 jaar ervaring in het bouwen van web-, mobiele en backendproducten voor marktplaats-, fintech- en SaaS-bedrijven.',
   },
   profile: {
     name: 'Vikum',
-    title: 'Fullstack Web',
-    subtitle: '& Mobile',
+    title: 'Full Stack',
+    subtitle: '& Product',
     email: 'hello@vikum.dev',
-    location: 'Gevestigd in Singapore',
+    location: 'Gevestigd in Mannheim, Duitsland',
     avatarUrl: '/profile.webp',
     copyright: '© 2026 Vikum. Alle rechten voorbehouden',
     hireButtonText: 'Neem contact op',
@@ -29,8 +29,8 @@ export const nlContent: SiteContent = {
     sectionLabel: 'INTRODUCTIE',
     greeting: 'Hallo, dit is',
     name: 'Vikum',
-    title: 'Fullstack Engineer en DevOps Enthousiast',
-    description: 'Ik bouw fullstack webapplicaties, mobiele apps en productgerichte oplossingen die echte problemen oplossen. Gepassioneerd over het creëren van naadloze gebruikerservaringen en schaalbare systemen.',
+    title: 'Senior Full Stack & Product Engineer',
+    description: 'Ik bouw web-, mobiele en backendproducten van begin tot eind. Het gaat mij om wat een feature doet voor gebruikers en het bedrijf, niet alleen of hij live gaat.',
     scrollCta: 'MIJN PROJECTEN',
   },
   about: {
@@ -39,7 +39,7 @@ export const nlContent: SiteContent = {
     headingAccent: 'beter verhaal',
     paragraphs: [
       "Ik floreer in productgebaseerde ontwikkelingsculturen met resultaatgericht werk, gespecialiseerd in web-, backend- en mobiele ontwikkeling om impactvolle oplossingen te leveren.",
-      "Met meer dan 8 jaar ervaring in fintech, food tech en vastgoedmarktplaatsen in Singapore en Sri Lanka, heb ik ontwikkelingsteams geleid, microservices geïntegreerd en schaalbare functies gebouwd voor webbanking-apps, mobiele platforms en digitale bestelsystemen. Van mijn begintijd met het bouwen van PHP-websites tot het leiden van mobile banking-teams bij Maybank en het ontwikkelen van marktplaatsproducten bij PropertyGuru, heb ik consequent oplossingen geleverd die technische excellentie verbinden met bedrijfsresultaten."
+      "In 10 jaar in fintech, proptech, food tech en hospitality-SaaS heb ik producten van probleem tot productie in handen gehad: aangescherpt met product en design, gebouwd over frontend, backend en mobiel, gemeten met live data en bijgestuurd waar het niet werkte. Onderweg heb ik teams en squads geleid, van het adminplatform van een hospitality-SaaS tot twee parallelle squads aan de nieuwe mobiele bankapp van Maybank Singapore. Nu werk ik bij PropertyGuru aan marktplaatsproducten. Ik woon in Mannheim en mag volledig in Duitsland werken."
     ],
   },
   resume: {
@@ -54,16 +54,16 @@ export const nlContent: SiteContent = {
           {
             id: 'exp-5',
             period: '2022 - Heden',
-            title: 'Senior Software Engineer',
-            organization: 'PropertyGuru Group - Singapore',
-            description: 'Bouwen van marktplaats agentproducten met focus op web- en backend-ontwikkeling. Ontwikkeling van Agentnet mobiele functies in een productgebaseerde, resultaatgerichte ontwikkelingscultuur.',
+            title: 'Full Stack Engineer → Senior Full Stack Engineer (Product)',
+            organization: 'PropertyGuru Group',
+            description: 'De rapportage- en factureringsmodules voor web en mobiel opnieuw gebouwd ter vervanging van een onbetrouwbare, vijf jaar oude micro-frontend, en ze over de hele stack sneller gemaakt. Een uitval van 89% na registratie op het pay-per-listing-platform onderzocht en met product een prijswijziging doorgevoerd: 7% meer aangemaakte advertenties in twee weken. Gerelateerde supporttickets met transactiesync, alerting en een herstel-tool tot bijna nul teruggebracht, een self-serviceportaal met een flink aandeel in de omzet opgeleverd en een grote rol gespeeld in de migratie van de oude PHP Symfony-codebase naar TypeScript.',
           },
           {
             id: 'exp-4',
             period: '2021 - 2022',
-            title: 'Software Engineer / Lead Developer',
-            organization: 'Maybank - Singapore',
-            description: 'Gebouwde functies voor Maybank webbanking-app. Leidde mobile banking app ontwikkelingsteam en coördineerde met offshore ontwikkelaars om producten op schema te leveren.',
+            title: 'Software Engineer → Lead Engineer',
+            organization: 'Maybank Singapore',
+            description: 'Begonnen op het nieuwe internetbankierplatform (web) in React: de module voor verhoging van de kredietlimiet en het Wealth360-dashboard. Daarna als Lead Engineer op de nieuwe mobiele bankapp: twee squads tegelijk geleid en Revenue360, Wealth360 mobiel en buitenlandse overboekingen opgeleverd onder vaste deadlines en MAS-regelgeving.',
           },
         ],
       },
@@ -81,14 +81,14 @@ export const nlContent: SiteContent = {
           {
             id: 'exp-2',
             period: '2018 - 2021',
-            title: 'Software Engineer / Lead Engineer',
+            title: 'Software Engineer → Team Lead',
             organization: 'Noetic Marketing Technologies (Pvt) Ltd',
             description: 'Leidde mobiele/web ontwikkelingsteams, geïntegreerde microservices in frontend producten, en beheerde het Noetic engineering team.',
           },
           {
             id: 'exp-1',
             period: '2015 - 2018',
-            title: 'Trainee Software Engineer / Associate Software Engineer',
+            title: 'Associate Software Engineer → Software Engineer',
             organization: 'Innovative Software Engineering (Pvt) Ltd',
             description: 'Werkte aan verschillende webontwikkelingsprojecten met PHP, JavaScript en MySQL. Assisteerde bij de ontwikkeling en onderhoud van klantwebsites en interne tools.',
           },
@@ -142,7 +142,7 @@ export const nlContent: SiteContent = {
         id: 'svc-2',
         title: 'Backend & Systeemarchitectuur',
         description:
-          'Ik ontwerp en ontwikkel backend-systemen met NestJS, MySQL, MongoDB, Redis en Python. Ik focus op onderhoudbare APIs, data-integriteit en architecturen die betrouwbaar schalen in productieomgevingen.',
+          'Ik ontwerp en ontwikkel backend-systemen met NestJS, MySQL, MongoDB en Redis. Ik focus op onderhoudbare APIs, data-integriteit en architecturen die betrouwbaar schalen in productieomgevingen.',
         projectLabel: 'PROJECTEN',
         icon: 'code',
       },
@@ -195,7 +195,7 @@ export const nlContent: SiteContent = {
         subtitle: 'Een trainings- en voedingsplatform voor coaches en hun cliënten',
         description: [
           'Endurep is een fitnessplatform gebouwd rond een <strong>NestJS-microservicebackend</strong> en een React Native-client. Coaches stellen programma&rsquo;s samen, wijzen ze toe aan cliënten en volgen de opvolging op één plek.',
-          'De services communiceren via RabbitMQ en draaien op Kubernetes, met MongoDB als primaire opslag. Deployments verlopen via GitHub Actions bij elke merge naar main.',
+          'De backend is event-driven, met BullMQ-jobqueues, Redis-caching en Meilisearch-indexering, en draait op een zelf gehost Kubernetes-cluster (K3s) met MongoDB als primaire opslag. Deployments verlopen via GitHub Actions en Flux GitOps.',
           'Lees meer over de architectuur op <a href="https://github.com/vikum-samare" target="_blank" rel="noopener noreferrer">GitHub</a>. Het lastigste was trainingssessies offline consistent houden: de mobiele client bewaart schrijfacties lokaal en synchroniseert zodra er weer verbinding is.',
         ],
         linkLabel: 'Bekijk Endurep',
@@ -226,7 +226,7 @@ export const nlContent: SiteContent = {
         subtitle: 'Web en mobiel bankieren voor Maybank Singapore',
         description: [
           'Ik begon bij het webteam van Maybank als <strong>frontendontwikkelaar met React</strong>, waar ik de module voor permanente en tijdelijke verhoging van de kredietlimiet opleverde, samen met de Wealth360-showcasemodule.',
-          'Daarna stapte ik over naar het team dat de nieuwe mobiele bankapp bouwde, als <strong>lead engineer</strong>. Daar was ik verantwoordelijk voor de Revenue360- en transactiemodules &mdash; inclusief buitenlandse transacties en factuurbetalingen &mdash; en leidde ik Wealth360 op mobiel.',
+          'Daarna stapte ik over naar het team dat de nieuwe mobiele bankapp bouwde, als <strong>lead engineer</strong>. Daar leidde ik twee squads tegelijk aan Revenue360, Wealth360 op mobiel en buitenlandse overboekingen, en werkte ik mee aan factuurbetalingen.',
           'Naast het ontwikkelwerk begeleidde ik junior ontwikkelaars, stemde ik af met een offshoreteam en rapporteerde ik de voortgang aan het management. Een jaar van opleveren onder strakke deadlines in een gereguleerde omgeving, zonder in te leveren op kwaliteit.',
         ],
       }),

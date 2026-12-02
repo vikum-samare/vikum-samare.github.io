@@ -28,7 +28,7 @@ export default function DeHomePage() {
       <Head>
         <title>{content.meta.title}</title>
         <meta name="description" content={content.meta.description} />
-        <meta name="keywords" content="Vikum Samaranayake, Vikum, Fullstack-Ingenieur, Mobile-Entwickler, Singapur" />
+        <meta name="keywords" content="Vikum Samaranayake, Vikum, Full Stack Engineer, Product Engineer, Mannheim" />
         <link rel="canonical" href="https://vikum.dev/de/" />
         <link rel="alternate" hrefLang="en" href="https://vikum.dev/" />
         <link rel="alternate" hrefLang="de" href="https://vikum.dev/de/" />

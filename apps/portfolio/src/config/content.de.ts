@@ -4,15 +4,15 @@ import { SiteContent } from '@/types';
 export const deContent: SiteContent = {
   locale: 'de',
   meta: {
-    title: 'Vikum Samaranayake - Fullstack-Ingenieur & Mobile-Entwickler',
-    description: 'Vikum Samaranayake ist ein Fullstack-Ingenieur und Mobile-Entwickler mit Sitz in Singapur und über 8 Jahren Erfahrung in der Entwicklung von Web-Apps, mobilen Plattformen und skalierbaren Systemen.',
+    title: 'Vikum Samaranayake - Senior Full Stack & Product Engineer',
+    description: 'Vikum Samaranayake ist Senior Full Stack & Product Engineer in Mannheim mit 10 Jahren Erfahrung in der Entwicklung von Web-, Mobile- und Backend-Produkten für Marktplatz-, Fintech- und SaaS-Unternehmen.',
   },
   profile: {
     name: 'Vikum',
-    title: 'Fullstack Web',
-    subtitle: '& Mobile',
+    title: 'Full Stack',
+    subtitle: '& Product',
     email: 'hello@vikum.dev',
-    location: 'Ansässig in Singapur',
+    location: 'Ansässig in Mannheim',
     avatarUrl: '/profile.webp',
     copyright: '© 2026 Vikum. Alle Rechte vorbehalten',
     hireButtonText: 'Kontakt aufnehmen',
@@ -29,8 +29,8 @@ export const deContent: SiteContent = {
     sectionLabel: 'VORSTELLUNG',
     greeting: 'Hallo, das ist',
     name: 'Vikum',
-    title: 'Fullstack-Ingenieur und DevOps-Enthusiast',
-    description: 'Ich entwickle Fullstack-Webanwendungen, mobile Apps und produktfokussierte Lösungen, die echte Probleme lösen. Leidenschaftlich daran interessiert, nahtlose Benutzererlebnisse und skalierbare Systeme zu schaffen.',
+    title: 'Senior Full Stack & Product Engineer',
+    description: 'Ich entwickle Web-, Mobile- und Backend-Produkte von Anfang bis Ende. Mir ist wichtig, was ein Feature für Nutzer und Geschäft bewirkt, nicht nur, ob es live geht.',
     scrollCta: 'MEINE PROJEKTE',
   },
   about: {
@@ -39,7 +39,7 @@ export const deContent: SiteContent = {
     headingAccent: 'besseren Geschichte',
     paragraphs: [
       "Ich gedeihe in produktbasierten Entwicklungskulturen mit ergebnisorientierten Arbeiten und spezialisiere mich auf Web-, Backend- und Mobile-Entwicklung, um wirkungsvolle Lösungen zu liefern.",
-      "Mit über 8 Jahren Erfahrung in den Bereichen Fintech, Food Tech und Immobilien-Marktplätzen in Singapur und Sri Lanka habe ich Entwicklungsteams geleitet, Microservices integriert und skalierbare Funktionen für Web-Banking-Apps, mobile Plattformen und digitale Bestellsysteme entwickelt. Von meinen Anfängen beim Erstellen von PHP-Websites bis zur Leitung von Mobile-Banking-Teams bei Maybank und der Entwicklung von Marktplatz-Produkten bei PropertyGuru habe ich konsequent Lösungen geliefert, die technische Exzellenz mit Geschäftsergebnissen verbinden."
+      "In 10 Jahren in Fintech, Proptech, Food Tech und Hospitality-SaaS habe ich Produkte vom Problem bis in die Produktion verantwortet: mit Product und Design geschärft, über Frontend, Backend und Mobile gebaut, mit Live-Daten gemessen und nachgebessert, wo es hakte. Dabei habe ich Teams und Squads geleitet, von der Admin-Plattform eines Hospitality-SaaS bis zu zwei parallelen Squads an der neuen Mobile-Banking-App von Maybank Singapore. Heute arbeite ich bei PropertyGuru an Marktplatz-Produkten. Ich lebe in Mannheim und habe eine volle Arbeitserlaubnis in Deutschland."
     ],
   },
   resume: {
@@ -54,16 +54,16 @@ export const deContent: SiteContent = {
           {
             id: 'exp-5',
             period: '2022 - Heute',
-            title: 'Senior Software-Ingenieur',
-            organization: 'PropertyGuru Group - Singapur',
-            description: 'Entwicklung von Marktplatz-Agentenprodukten mit Fokus auf Web- und Backend-Entwicklung. Entwicklung von Agentnet-Mobile-Funktionen in einer produktbasierten, ergebnisorientierten Entwicklungskultur.',
+            title: 'Full Stack Engineer → Senior Full Stack Engineer (Product)',
+            organization: 'PropertyGuru Group',
+            description: 'Neuentwicklung der Reporting- und Billing-Module für Web und Mobile als Ersatz für ein unzuverlässiges, fünf Jahre altes Micro-Frontend, durchgehend schneller gemacht. Einen Abbruch von 89 % nach der Registrierung auf der Pay-per-Listing-Plattform analysiert und mit Product eine Preisänderung umgesetzt: 7 % mehr erstellte Inserate in zwei Wochen. Zugehörige Support-Tickets mit Transaktions-Sync, Alerting und einem Recovery-Tool nahezu auf null gebracht, ein Self-Service-Portal mit spürbarem Umsatzanteil ausgeliefert und maßgeblich an der Migration der alten PHP-Symfony-Codebasis nach TypeScript mitgewirkt.',
           },
           {
             id: 'exp-4',
             period: '2021 - 2022',
-            title: 'Software-Ingenieur / Lead-Entwickler',
-            organization: 'Maybank - Singapur',
-            description: 'Entwicklung von Funktionen für die Maybank Web-Banking-App. Leitung des Mobile-Banking-App-Entwicklungsteams und Koordination mit Offshore-Entwicklern zur termingerechten Produktlieferung.',
+            title: 'Software Engineer → Lead Engineer',
+            organization: 'Maybank Singapore',
+            description: 'Start auf der neuen Internet-Banking-Plattform (Web) mit React: Module zur Erhöhung des Kreditkartenlimits und das Wealth360-Dashboard. Danach als Lead Engineer in der neuen Mobile-Banking-App: zwei Squads parallel geleitet und Revenue360, Wealth360 Mobile und Auslandsüberweisungen unter festen Fristen und MAS-Vorgaben ausgeliefert.',
           },
         ],
       },
@@ -81,14 +81,14 @@ export const deContent: SiteContent = {
           {
             id: 'exp-2',
             period: '2018 - 2021',
-            title: 'Software-Ingenieur / Lead-Ingenieur',
+            title: 'Software Engineer → Team Lead',
             organization: 'Noetic Marketing Technologies (Pvt) Ltd',
             description: 'Leitung von Mobile/Web-Entwicklungsteams, Integration von Microservices in Frontend-Produkte und Verwaltung des Noetic-Ingenieursteams.',
           },
           {
             id: 'exp-1',
             period: '2015 - 2018',
-            title: 'Trainee Software-Ingenieur / Associate Software-Ingenieur',
+            title: 'Associate Software Engineer → Software Engineer',
             organization: 'Innovative Software Engineering (Pvt) Ltd',
             description: 'Arbeit an verschiedenen Webentwicklungsprojekten mit PHP, JavaScript und MySQL. Unterstützung bei der Entwicklung und Wartung von Kunden-Websites und internen Tools.',
           },
@@ -142,7 +142,7 @@ export const deContent: SiteContent = {
         id: 'svc-2',
         title: 'Backend & Systemarchitektur',
         description:
-          'Ich entwerfe und entwickle Backend-Systeme mit NestJS, MySQL, MongoDB, Redis und Python. Mein Fokus liegt auf wartbaren APIs, Datenintegrität und Architekturen, die in Produktionsumgebungen zuverlässig skalieren.',
+          'Ich entwerfe und entwickle Backend-Systeme mit NestJS, MySQL, MongoDB und Redis. Mein Fokus liegt auf wartbaren APIs, Datenintegrität und Architekturen, die in Produktionsumgebungen zuverlässig skalieren.',
         projectLabel: 'PROJEKTE',
         icon: 'code',
       },
@@ -195,7 +195,7 @@ export const deContent: SiteContent = {
         subtitle: 'Eine Trainings- und Ernährungsplattform für Coaches und ihre Kunden',
         description: [
           'Endurep ist eine Fitnessplattform auf Basis eines <strong>NestJS-Microservice-Backends</strong> und eines React-Native-Clients. Coaches erstellen Programme, weisen sie Kunden zu und verfolgen die Umsetzung an einem Ort.',
-          'Die Services kommunizieren über RabbitMQ und laufen auf Kubernetes, mit MongoDB als primärem Datenspeicher. Deployments erfolgen bei jedem Merge auf main über GitHub Actions.',
+          'Das Backend ist ereignisgesteuert, mit BullMQ-Job-Queues, Redis-Caching und Meilisearch-Indexierung, und läuft auf einem selbst gehosteten Kubernetes-Cluster (K3s) mit MongoDB als primärem Datenspeicher. Deployments laufen über GitHub Actions und Flux-GitOps.',
           'Mehr zur Architektur auf <a href="https://github.com/vikum-samare" target="_blank" rel="noopener noreferrer">GitHub</a>. Am schwierigsten war es, Trainingseinheiten offline konsistent zu halten: Der mobile Client puffert Schreibvorgänge lokal und gleicht sie ab, sobald wieder eine Verbindung besteht.',
         ],
         linkLabel: 'Endurep ansehen',
@@ -226,7 +226,7 @@ export const deContent: SiteContent = {
         subtitle: 'Web- und Mobile-Banking für Maybank Singapur',
         description: [
           'Ich kam als <strong>Frontend-Entwickler mit React</strong> zum Web-App-Team von Maybank und lieferte dort das Modul zur dauerhaften und temporären Erhöhung des Kreditkartenlimits sowie das Wealth360-Showcase-Modul.',
-          'Anschließend wechselte ich als <strong>Lead Engineer</strong> in das Team für die neue Mobile-Banking-App. Dort verantwortete ich die Revenue360- und Transaktionsmodule &mdash; einschließlich Auslandstransaktionen und Rechnungszahlungen &mdash; und leitete Wealth360 auf mobiler Seite.',
+          'Anschließend wechselte ich als <strong>Lead Engineer</strong> in das Team für die neue Mobile-Banking-App. Dort leitete ich zwei Squads parallel an Revenue360, Wealth360 auf mobiler Seite und Auslandsüberweisungen und habe an den Rechnungszahlungen mitgearbeitet.',
           'Neben der Entwicklungsarbeit habe ich Junior-Entwickler betreut, mich mit einem Offshore-Team abgestimmt und dem Management regelmäßig berichtet. Ein Jahr Auslieferung unter engen Fristen in einem regulierten Umfeld, ohne Abstriche bei der Qualität.',
         ],
       }),

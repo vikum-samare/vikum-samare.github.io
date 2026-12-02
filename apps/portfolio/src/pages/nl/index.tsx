@@ -28,7 +28,7 @@ export default function NlHomePage() {
       <Head>
         <title>{content.meta.title}</title>
         <meta name="description" content={content.meta.description} />
-        <meta name="keywords" content="Vikum Samaranayake, Vikum, fullstack engineer, mobile developer, Singapore" />
+        <meta name="keywords" content="Vikum Samaranayake, Vikum, full stack engineer, product engineer, Mannheim, Duitsland" />
         <link rel="canonical" href="https://vikum.dev/nl/" />
         <link rel="alternate" hrefLang="en" href="https://vikum.dev/" />
         <link rel="alternate" hrefLang="de" href="https://vikum.dev/de/" />
