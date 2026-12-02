@@ -16,7 +16,7 @@ export function HeroSection({ content }: HeroSectionProps) {
         
         <h1 className="heading-xl mt-8 text-balance">
           {content.greeting}{' '}
-          <span className="accent-text">{content.name}</span>,{' '}
+          <span className="accent-text">{content.name}</span>,<br className="hidden lg:inline" />{' '}
           {content.title}
         </h1>
         
