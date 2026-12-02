@@ -30,7 +30,7 @@ interface ProjectMedia {
 const media: Record<ProjectId, ProjectMedia> = {
   'proj-1': {
     imageUrl: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=600&fit=crop',
-    tags: ['NestJS', 'MongoDB', 'React Native', 'Kubernetes', 'RabbitMQ', 'GitHub Actions'],
+    tags: ['NestJS', 'MongoDB', 'React Native', 'Kubernetes', 'BullMQ', 'GitHub Actions'],
     link: '#',
     coverUrl: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&h=700&fit=crop',
     screenshots: [

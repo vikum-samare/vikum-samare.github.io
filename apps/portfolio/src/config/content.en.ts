@@ -4,15 +4,15 @@ import { SiteContent } from '@/types';
 export const enContent: SiteContent = {
   locale: 'en',
   meta: {
-    title: 'Vikum Samaranayake - Fullstack Engineer & Mobile Developer',
-    description: 'Vikum Samaranayake is a Fullstack Engineer and Mobile Developer based in Singapore with 8+ years of experience building web apps, mobile platforms, and scalable systems.',
+    title: 'Vikum Samaranayake - Senior Full Stack & Product Engineer',
+    description: 'Vikum Samaranayake is a senior full stack and product engineer based in Mannheim, Germany, with 10 years of experience building web, mobile and backend products for marketplace, fintech and SaaS companies.',
   },
   profile: {
     name: 'Vikum',
-    title: 'Fullstack Web',
-    subtitle: '& Mobile',
+    title: 'Full Stack',
+    subtitle: '& Product',
     email: 'hello@vikum.dev',
-    location: 'Based in Singapore',
+    location: 'Based in Mannheim, Germany',
     avatarUrl: '/profile.webp',
     copyright: '© 2026 Vikum. All Rights Reserved',
     hireButtonText: 'Get in touch',
@@ -29,8 +29,8 @@ export const enContent: SiteContent = {
     sectionLabel: 'INTRODUCE',
     greeting: 'Hello, this is',
     name: 'Vikum',
-    title: 'Fullstack Engineer and DevOps Enthusiast',
-    description: 'I build fullstack web applications, mobile apps, and product-focused solutions that solve real problems. Passionate about creating seamless user experiences and scalable systems.',
+    title: 'Senior Full Stack & Product Engineer',
+    description: 'I build web, mobile and backend products end to end, and I care about what a feature does for users and the business, not just whether it ships.',
     scrollCta: 'MY PROJECTS',
   },
   about: {
@@ -39,7 +39,7 @@ export const enContent: SiteContent = {
     headingAccent: 'better story',
     paragraphs: [
       "I thrive in product-based development cultures with outcome-focused work, specializing in web, backend, and mobile development to deliver impactful solutions.",
-      "With over 8 years of experience spanning fintech, food tech, and real estate marketplaces across Singapore and Sri Lanka, I've led development teams, integrated microservices, and built scalable features for web banking apps, mobile platforms, and digital ordering systems. From my early days building PHP websites to leading mobile banking teams at Maybank and developing marketplace products at PropertyGuru, I've consistently delivered solutions that bridge technical excellence with business outcomes."
+      "With 10 years across fintech, proptech, food tech and hospitality SaaS, I've owned products from the problem to production: shaping them with product and design, building them across frontend, backend and mobile, then measuring them with live data and fixing what isn't working. I've led squads and teams along the way, from a hospitality SaaS admin platform to two parallel squads on Maybank Singapore's new mobile banking app, and today I work on marketplace products at PropertyGuru. I'm based in Mannheim with full right to work in Germany."
     ],
   },
   resume: {
@@ -54,16 +54,16 @@ export const enContent: SiteContent = {
           {
             id: 'exp-5',
             period: '2022 - Present',
-            title: 'Senior Software Engineer',
-            organization: 'PropertyGuru Group - Singapore',
-            description: 'Building marketplace agent products focusing on web and backend development. Developing Agentnet mobile features in a product-based, outcome-focused development culture.',
+            title: 'Full Stack Engineer → Senior Full Stack Engineer (Product)',
+            organization: 'PropertyGuru Group',
+            description: 'Rebuilt the reporting and billing modules across web and mobile, replacing an unreliable five-year-old micro-frontend, and made them faster end to end. Diagnosed an 89% post-sign-up drop-off on the pay-per-listing platform and drove a pricing change with product, lifting created listings 7% in two weeks. Took related support tickets to near zero with transaction sync, alerting and a recovery tool, shipped a self-serve portal that brings in a meaningful share of sales, and played a major part in moving the legacy PHP Symfony codebase to TypeScript.',
           },
           {
             id: 'exp-4',
             period: '2021 - 2022',
-            title: 'Software Engineer / Lead Developer',
-            organization: 'Maybank - Singapore',
-            description: 'Built features for Maybank web banking app. Led mobile banking app development team and coordinated with offshore developers to deliver products on schedule.',
+            title: 'Software Engineer → Lead Engineer',
+            organization: 'Maybank Singapore',
+            description: 'Started on the new web internet banking platform in React, delivering the credit card limit-increase and Wealth360 dashboard modules. Moved to the new mobile banking app as Lead Engineer, leading two squads in parallel to deliver Revenue360, Wealth360 mobile and overseas transfers on fixed deadlines under MAS regulatory requirements.',
           },
         ],
       },
@@ -81,14 +81,14 @@ export const enContent: SiteContent = {
           {
             id: 'exp-2',
             period: '2018 - 2021',
-            title: 'Software Engineer / Lead Engineer',
+            title: 'Software Engineer → Team Lead',
             organization: 'Noetic Marketing Technologies (Pvt) Ltd',
             description: 'Led mobile/web development teams, integrated microservices into frontend products, and managed the Noetic engineering team.',
           },
           {
             id: 'exp-1',
             period: '2015 - 2018',
-            title: 'Trainee Software Engineer / Associate Software Engineer',
+            title: 'Associate Software Engineer → Software Engineer',
             organization: 'Innovative Software Engineering (Pvt) Ltd',
             description: 'Worked on various web development projects using PHP, JavaScript, and MySQL. Assisted in the development and maintenance of client websites and internal tools.',
           },
@@ -142,7 +142,7 @@ export const enContent: SiteContent = {
         id: 'svc-2',
         title: 'Backend & System Architecture',
         description:
-          'I design and develop backend systems using NestJS, MySQL, MongoDB, Redis, and Python. I focus on maintainable APIs, data integrity, and architectures that scale reliably in production environments.',
+          'I design and develop backend systems using NestJS, MySQL, MongoDB and Redis. I focus on maintainable APIs, data integrity, and architectures that scale reliably in production environments.',
         projectLabel: 'PROJECTS',
         icon: 'code',
       },
@@ -195,7 +195,7 @@ export const enContent: SiteContent = {
         subtitle: 'A training and nutrition platform for coaches and their clients',
         description: [
           'Endurep is a fitness platform built around a <strong>NestJS microservice backend</strong> and a React Native client. Coaches build programmes, assign them to clients, and track adherence in one place.',
-          'The services communicate over RabbitMQ and run on Kubernetes, with MongoDB as the primary store. Deployments ship through GitHub Actions on every merge to main.',
+          'The backend is event-driven, with BullMQ job queues, Redis caching and Meilisearch indexing, and runs on a self-hosted Kubernetes (K3s) cluster with MongoDB as the primary store. Deployments ship through GitHub Actions and Flux GitOps.',
           'Read more about the architecture on <a href="https://github.com/vikum-samare" target="_blank" rel="noopener noreferrer">GitHub</a>. The hardest part was keeping workout sessions consistent offline: the mobile client queues writes locally and reconciles them when connectivity returns.',
         ],
         linkLabel: 'Visit Endurep',
@@ -226,7 +226,7 @@ export const enContent: SiteContent = {
         subtitle: 'Web and mobile banking for Maybank Singapore',
         description: [
           'I joined the Maybank web app team as a <strong>frontend engineer working in React</strong>, where I delivered the permanent and temporary credit card limit increase module, along with the Wealth360 showcase module.',
-          'I then moved to the team building the new mobile banking app as a <strong>lead engineer</strong>, owning the Revenue360 and transaction modules &mdash; including foreign transactions and bill payments &mdash; and leading Wealth360 on mobile.',
+          'I then moved to the team building the new mobile banking app as a <strong>lead engineer</strong>, leading two squads in parallel on the Revenue360 module, Wealth360 on mobile and overseas transfers, and contributing to bill payments.',
           'Alongside the delivery work I mentored junior developers, coordinated with an off-shore team, and reported progress to senior management. It was a year of shipping to tight deadlines in a regulated environment without letting quality slip.',
         ],
       }),
